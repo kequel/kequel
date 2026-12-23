@@ -16,7 +16,6 @@ karolina glaza, gdańsk
 $ cat now.txt
 embedded firmware validation intern @ intel     feb 2026 - now
 b.eng. computer science @ gdańsk tech           2023 - 2027
-mentee @ it for she
 
 $ cat certs.txt
 professional scrum master i
